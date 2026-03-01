@@ -1,0 +1,1 @@
+// Testes unitários\ndescribe('Simulador de Investimentos', () => {\n    it('deve calcular o montante final corretamente', () => {\n        const result = calcularMontante(1000, 0.05, 2); // Exemplo de função a ser testada\n        expect(result).toBe(1102.5);\n    });\n});

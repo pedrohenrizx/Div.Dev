@@ -1,0 +1,1 @@
+// Notification implementation\nfunction notifyUser(message) {\n    console.log(`Notification: ${message}`); // Replace with real notification logic\n} \n\nmodule.exports = { notifyUser };

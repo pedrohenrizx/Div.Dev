@@ -1,0 +1,1 @@
+// Função para exportar relatório\nfunction exportReport(data) {\n    const json = JSON.stringify(data);\n    const blob = new Blob([json], { type: 'application/json' });\n    const url = URL.createObjectURL(blob);\n    const a = document.createElement('a');\n    a.href = url;\n    a.download = 'relatorio.json';\n    a.click();\n    URL.revokeObjectURL(url);\n}

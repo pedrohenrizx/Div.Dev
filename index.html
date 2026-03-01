@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <title>Simulador de Investimentos</title>
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <div class="container mx-auto p-4">
+        <header class="mb-6">
+            <h1 class="text-3xl font-bold">Simulador de Investimentos</h1>
+        </header>
+        <main>\n            <button id='theme-toggle' class='bg-gray-500 text-white p-2 rounded'>Alternar Tema</button
+            <form id="investment-form" class="bg-white p-6 rounded shadow-md">
+                <div class="mb-4">
+                    <label for="initial-amount" class="block text-sm font-medium">Valor Inicial:</label>
+                    <input type="number" id="initial-amount" class="mt-1 p-2 border border-gray-300 rounded w-full" required>
+                </div>
+                <div class="mb-4">
+                    <label for="interest-rate" class="block text-sm font-medium">Taxa de Juros Anual (%):</label>
+                    <input type="number" id="interest-rate" class="mt-1 p-2 border border-gray-300 rounded w-full" required>
+                </div>
+                <div class="mb-4">
+                    <label for="years" class="block text-sm font-medium">Prazo (anos):</label>
+                    <input type="number" id="years" class="mt-1 p-2 border border-gray-300 rounded w-full" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-500 text-white p-2 rounded">Calcular</button>
+                <div id="result" class="mt-4 hidden">
+                    <h2 class="text-lg font-semibold" id="result-title">Resultado:</h2>
+                    <p id="final-amount"></p>
+                    <p id="profit"></p>
+                </div>
+                <div id="error-message" class="hidden text-red-500 mt-4"></div>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

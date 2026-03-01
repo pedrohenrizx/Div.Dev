@@ -1,0 +1,1 @@
+// Cache implementation with Node.js\nconst NodeCache = require('node-cache');\nconst myCache = new NodeCache();\n\n// Function to set cache data\nfunction setCache(key, value) {\n    myCache.set(key, value);\n}\n\n// Function to get cache data\nfunction getCache(key) {\n    return myCache.get(key);\n}\n\nmodule.exports = { setCache, getCache };

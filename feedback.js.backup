@@ -1,0 +1,1 @@
+document.getElementById('feedback-form').addEventListener('submit', function(event) {\n    event.preventDefault();\n    const message = document.getElementById('feedback').value;\n    // Implementar lógica para enviar feedback para o servidor\n    console.log('Feedback enviado:', message);\n});

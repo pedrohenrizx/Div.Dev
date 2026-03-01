@@ -1,0 +1,1 @@
+// Seleção de tema claro/escuro\ndocument.addEventListener('DOMContentLoaded', () => {\n    const toggleThemeButton = document.getElementById('theme-toggle');\n    const body = document.body;\n    toggleThemeButton.addEventListener('click', () => {\n        body.classList.toggle('dark');\n    });\n});
