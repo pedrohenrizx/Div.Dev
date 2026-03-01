@@ -1,1 +1,61 @@
-# Simulador de Investimentos\n\nEste é um aplicativo web que permite aos usuários simular investimentos, calcular rendimentos futuros e fornecer feedback sobre a experiência do usuário. Este projeto foi desenvolvido utilizando Node.js, SQLite, Tailwind CSS e outras tecnologias modernas.\n\n## Funcionalidades\n- **Cadastro e Login:** Os usuários podem se cadastrar e fazer login para acessar o simulador.\n- **Simulação de Investimentos:** Os usuários podem inserir um valor inicial, taxa de juros e prazo para simular seus investimentos.\n- **Feedback do Usuário:** Os usuários podem deixar feedback sobre a aplicação.\n- **Multi-idioma:** O aplicativo suporta múltiplos idiomas.\n\n## Tecnologias Utilizadas\n- **Node.js:** Para o backend.\n- **Express:** Framework web para desenvolver o servidor.\n- **SQLite:** Banco de dados leve para armazenar informações de usuários.\n- **Tailwind CSS:** Framework CSS para estilização responsiva.\n- **JSONwebtoken:** Para autenticação baseada em tokens.\n- **bcrypt:** Para hash de senhas.\n\n## Como Iniciar o Projeto\n1. **Clone o repositório:**\n   ```bash\n   git clone https://github.com/seu-usuario/simulador-investimentos.git\n   ```\n\n2. **Entre no diretório do projeto:**\n   ```bash\n   cd simulador-investimentos\n   ```\n\n3. **Instale as dependências:**\n   ```bash\n   npm install\n   ```\n\n4. **Inicie o servidor:**\n   ```bash\n   npm start\n   ```\n\n5. **Acesse o aplicativo:**\n   - Abra o navegador e vá para `http://localhost:3000`.\n\n## Como Usar o Aplicativo\n1. **Registrar-se:**\n   - Vá para a página de registro e preencha o formulário com um nome de usuário e senha.\n\n2. **Login:**\n   - Após o registro, faça login usando suas credenciais.\n\n3. **Simular um Investimento:**\n   - Insira o valor inicial, taxa de juros e prazo de investimento na página do simulador.\n   - Clique em "Calcular" para ver o montante final e o lucro obtido.\n\4. **Deixar Feedback:**\n   - Vá para a seção de feedback e compartilhe sua opinião sobre o aplicativo.\n\n## Licença\nEste projeto está licenciado sob a MIT License.\n\n## Contribuições\nContribuições são bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.\n\nPara mais informações, entre em contato!\n
+# Simulador de Investimentos
+
+Este é um aplicativo web que permite aos usuários simular investimentos, calcular rendimentos futuros e fornecer feedback sobre a experiência do usuário. Este projeto foi desenvolvido utilizando Node.js, SQLite, Tailwind CSS e outras tecnologias modernas.
+
+## Funcionalidades
+- **Cadastro e Login:** Os usuários podem se cadastrar e fazer login para acessar o simulador.
+- **Simulação de Investimentos:** Os usuários podem inserir um valor inicial, taxa de juros e prazo para simular seus investimentos.
+- **Feedback do Usuário:** Os usuários podem deixar feedback sobre a aplicação.
+- **Multi-idioma:** O aplicativo suporta múltiplos idiomas.
+
+## Tecnologias Utilizadas
+- **Node.js:** Para o backend.
+- **Express:** Framework web para desenvolver o servidor.
+- **SQLite:** Banco de dados leve para armazenar informações de usuários.
+- **Tailwind CSS:** Framework CSS para estilização responsiva.
+- **JSONwebtoken:** Para autenticação baseada em tokens.
+- **bcrypt:** Para hash de senhas.
+
+## Como Iniciar o Projeto
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/seu-usuario/simulador-investimentos.git
+   ```
+
+2. **Entre no diretório do projeto:**
+   ```bash
+   cd simulador-investimentos
+   ```
+
+3. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
+
+4. **Inicie o servidor:**
+   ```bash
+   npm start
+   ```
+
+5. **Acesse o aplicativo:**
+   - Abra o navegador e vá para `http://localhost:3000`.
+
+## Como Usar o Aplicativo
+1. **Registrar-se:**
+   - Vá para a página de registro e preencha o formulário com um nome de usuário e senha.
+
+2. **Login:**
+   - Após o registro, faça login utilizando suas credenciais.
+
+3. **Simular um Investimento:**
+   - Insira o valor inicial, taxa de juros e prazo de investimento na página do simulador.
+   - Clique em "Calcular" para ver o montante final e o lucro obtido.
+
+4. **Deixar Feedback:**
+   - Vá para a seção de feedback e compartilhe sua opinião sobre o aplicativo.
+
+## Licença
+Este projeto está licenciado sob a MIT License.
+
+## Contribuições
+Contribuições são bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.
